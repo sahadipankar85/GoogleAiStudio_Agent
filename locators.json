@@ -1,4 +1,4 @@
 {
     "ElementsMenu": "//h5[normalize-space()='Elements']",
-    "TextBoxLink": "//li[@id='item-0' and normalize-space()='Text Box']"
+    "TextBoxLink": "//li[@id='item-0']//span[normalize-space()='Text Box']"
 }
